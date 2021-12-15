@@ -1,13 +1,13 @@
 # Frequently Asked Questions
-- [What is WOWX?](#what-is-wowx-)
-- [How is this different from "wrapped" tokens of Monero offered by Secret Network or THORChain?](#how-is-this-different-from-wrapped-tokens-of-monero-offered-by-secret-network-or-torchain-)
-- [Where can I buy WOWX?](#where-can-i-buy-wowx-)
-- [Was there a presale or public sale?](#was-there-a-presale-or-public-sale-)
-- [Was there are a dev tax or founder's reward?](#was-there-are-a-dev-tax-or-founders-reward-)
-- [What is the tokenomics?](#what-is-the-tokenomics-)
-- [How can I stake WOW?](#how-can-i-stake-wow-)
-- [Are WOWX transactions private?](#are-wowx-transactions-private-)
-- [Where is the white paper and road map?](#where-is-the-white-paper-and-road-map-)
+- [What is WOWX?](#what-is-wowx)
+- [How is this different from "wrapped" tokens of Monero offered by Secret Network or THORChain?](#how-is-this-different-from-wrapped-tokens-of-monero-offered-by-secret-network-or-thorchain)
+- [Where can I buy WOWX?](#what-can-i-do-with-wowx)
+- [Was there a presale or public sale?](#was-there-a-presale-or-public-sale)
+- [Was there are a dev tax or founder's reward?](#was-there-are-a-dev-tax-or-founders-reward)
+- [What is the tokenomics?](#what-is-the-tokenomics)
+- [How can I stake WOW?](#how-can-i-stake-wow)
+- [Are WOWX transactions private?](#are-wowx-transactions-private)
+- [Where is the white paper and road map?](#where-is-the-white-paper-and-road-map)
 
 ---
 
