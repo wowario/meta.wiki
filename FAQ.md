@@ -4,7 +4,7 @@
 - [What can I do with WOWX?](#what-can-i-do-with-wowx)
 - [Where can I buy WOWX?](#where-can-i-buy-wowx)
 - [Was there a presale or public sale?](#was-there-a-presale-or-public-sale)
-- [Was there a dev tax or founder's reward?](#was-there-a-dev-tax-or-founders-reward)
+- [Was there a founder's reward?](#was-there-a-founders-reward)
 - [What is the tokenomics?](#what-is-the-tokenomics)
 - [How can I stake WOW?](#how-can-i-stake-wow)
 - [Are WOWX transactions private?](#are-wowx-transactions-private)
@@ -28,7 +28,7 @@ Like love, you can not buy WOWX. It is earned by [doing development work](https:
 ## Was there a presale or public sale?
 No. WOWX was/is not for sale.
 
-## Was there a dev tax or founder's reward?
+## Was there a founder's reward?
 No.
 
 ## What is the tokenomics?
