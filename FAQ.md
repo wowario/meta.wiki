@@ -9,6 +9,7 @@
 - [How can I stake WOW?](#how-can-i-stake-wow)
 - [Are WOWX transactions private?](#are-wowx-transactions-private)
 - [Where is the white paper and road map?](#where-is-the-white-paper-and-road-map)
+- [Which wallet could I use to store WOWX?](#which-wallet-could-i-use-to-store-wowx)
 
 ---
 
@@ -44,3 +45,6 @@ Fuck no. WOWX is on a completely [transparent and traceable blockchain](https://
 
 ## Where is the white paper and road map?
 You must be new around here. The [white paper](https://wownero.org/whitepaper.pdf) and the [road map](https://wownero.org/img/roadmap.jpg).
+
+## Which wallet could I use to store WOWX?
+You could use [MetaMask](https://support.avax.network/en/articles/4626956-how-do-i-set-up-metamask-on-avalanche) or the [Avalanche's official web wallet](https://wallet.avax.network). Click on "Import tokens" or "Add Token" and enter WOWX Token Contract Address, which is `0xba5dc7e77d150816b758e9826fcad2d74820e379`. It is possible to use [Ledger Nano S or Nano X with Avalanche](https://docs.avax.network/build/tutorials/platform/setup-your-ledger-nano-s-with-avalanche).
