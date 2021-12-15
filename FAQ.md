@@ -1,7 +1,8 @@
 # Frequently Asked Questions
 - [What is WOWX?](#what-is-wowx)
 - [How is this different from "wrapped" tokens of Monero offered by Secret Network or THORChain?](#how-is-this-different-from-wrapped-tokens-of-monero-offered-by-secret-network-or-thorchain)
-- [Where can I buy WOWX?](#what-can-i-do-with-wowx)
+- [What can I do with WOWX?](#what-can-i-do-with-wowx)
+- [Where can I buy WOWX?](#where-can-i-buy-wowx)
 - [Was there a presale or public sale?](#was-there-a-presale-or-public-sale)
 - [Was there are a dev tax or founder's reward?](#was-there-are-a-dev-tax-or-founders-reward)
 - [What is the tokenomics?](#what-is-the-tokenomics)
