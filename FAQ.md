@@ -1,0 +1,45 @@
+# Frequently Asked Questions
+- [What is WOWX?](#what-is-wowx-)
+- [How is this different from "wrapped" tokens of Monero offered by Secret Network or THORChain?](#how-is-this-different-from-wrapped-tokens-of-monero-offered-by-secret-network-or-torchain-)
+- [Where can I buy WOWX?](#where-can-i-buy-wowx-)
+- [Was there a presale or public sale?](#was-there-a-presale-or-public-sale-)
+- [Was there are a dev tax or founder's reward?](#was-there-are-a-dev-tax-or-founders-reward-)
+- [What is the tokenomics?](#what-is-the-tokenomics-)
+- [How can I stake WOW?](#how-can-i-stake-wow-)
+- [Are WOWX transactions private?](#are-wowx-transactions-private-)
+- [Where is the white paper and road map?](#where-is-the-white-paper-and-road-map-)
+
+---
+
+## What is WOWX?
+
+WOWX is a [simple ERC-20 token](https://github.com/wownerox/meta/blob/main/contracts/wowx.sol) based on the [Open Zeppelin](https://openzeppelin.com) standard, which was launched on the [Avalanche network](https://www.avax.network/). It is a governance/utility token, which will eventually be used for [voting on proposals](https://github.com/wownerox/meta/issues/4).
+
+## How is this different from "wrapped" tokens of Monero offered by Secret Network or THORChain?
+In those platforms, users are actually buying a token in exchange for their hard earned Monero. Bridge operators pinky swear that the tokens are backed by underlying assets and they will not go all Bernie Madoff on users or get [hacked](https://www.coindesk.com/markets/2021/07/23/blockchain-protocol-thorchain-suffers-8m-hack/). With WowneroX, you are receiving free tokens for doing wow stuff. At all times, you have complete control over your private keys. Also, WOWX is build on a network with a [full-fledged ecosystem](https://ecosystem.avax.network/marketplace?tag=).
+
+## What can I do with WOWX?
+Whatever you can do with any other ERC-20 token. The asset is on a permissionless system, it is up to you brah.
+
+## Where can I buy WOWX?
+Like love, you can not buy WOWX. It is earned by [doing development work](https://github.com/wownerox/meta/issues?q=is%3Aissue+is%3Aopen+label%3Abounty) or [locking WOW for a year](https://forum.wownero.com/t/how-to-stake-wow-and-claim-100-apy-rewards/1042) in your wallet.
+
+## Was there a presale or public sale?
+No. WOWX was/is not for sale.
+
+## Was there are a dev tax or founder's reward?
+No.
+
+## What is the tokenomics?
+200 million capped supply, 80% rewards, 20% development bounties
+
+## How can I stake WOW?
+
+Follow these [directions](https://forum.wownero.com/t/how-to-stake-wow-and-claim-100-apy-rewards/1042).
+
+## Are WOWX transactions private?
+
+Fuck no. WOWX is on a completely [transparent and traceable blockchain](https://snowtrace.io). If you need to make a private transaction, [just use Monero](https://www.getmonero.org).
+
+## Where is the white paper and road map?
+You must be new around here. The [white paper](https://wownero.org/whitepaper.pdf) and the [road map](https://wownero.org/img/roadmap.jpg).
