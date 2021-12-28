@@ -12,6 +12,7 @@
 - [Which wallet could I use to store WOWX?](#which-wallet-could-i-use-to-store-wowx)
 - [How is the WOWX supply managed?](#how-is-the-wowx-supply-managed)
 - [How can I monitor multisig transactions coming from the supply](#how-can-i-monitor-multisig-transactions-coming-from-the-supply)
+- [How could I audit the supply?](how-could-i-audit-the-supply)
 
 ---
 
@@ -97,3 +98,21 @@ To load the multsig,
 - add safe wallet address: `0x28A32244A2075d204C625FB825Ead7BcB4EfDd90`
 - name addresses (optional)
 - click on add wallet
+
+## How could I audit the supply?
+As WOWX is on a transparent [blockchain](https://support.avax.network/en/articles/4064677-what-is-a-blockchain), you can see all transactions and circulating supply in the [SnowTrace](https://snowtrace.io) [block explorer](https://support.avax.network/en/articles/4587096-what-is-a-block-explorer). The WOWX contract is located [here](https://snowtrace.io/token/0xba5dc7e77d150816b758e9826fcad2d74820e379) and the multisig wallet [here](https://snowtrace.io/address/0x28A32244A2075d204C625FB825Ead7BcB4EfDd90). 
+
+For checking staked WOW, the process is a little different given that Wownero has an obfuscated blockchain based on [Monero tech](https://www.getmonero.org/get-started/what-is-monero/), which is optionally transparent.
+- Set up [Tor browser](https://www.torproject.org/download/)
+- Open the Tor browser and go to:
+
+> http://li4gteemkkrnwwbc4hnrlq2vrvm2bpx3dzlrff2aggj7wihq66hfsbyd.onion:4006/list
+
+- Download [latest binaries](https://git.wownero.com/wownero/wownero/releases)
+- Open terminal, run `wownerod` to sync with network (takes about 30 minutes)
+- Once synced, open new terminal tab, open any wallet with `wownero-wallet-cli` (can be a new wallet or one of your old wallets.. it doesn't matter)
+- Using the data in the WowneroX Stake List, you can independently verify the locked amount by running this command for each entry in `wownero-wallet-cli`
+
+> check_tx_key TXID TXKEY ADDRESS
+
+To calculate when the WOW amount would be unlocked, in `wownerod`, enter `print_tx TXID +json`. Subtract the unlock_time number from the current block height, multiply by 5, divide by 60, and then divide by 24 to get the number of days left.
