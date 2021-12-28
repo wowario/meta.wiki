@@ -1,7 +1,7 @@
 # Frequently Asked Questions
 - [What is WOWX?](#what-is-wowx)
 - [What is the difference between WOW and WOWX?](#what-is-the-difference-between-wow-and-wowx)
-- [How is the difference from "wrapped" tokens of Monero offered by Secret Network or THORChain?](#how-is-the-difference-from-wrapped-tokens-of-monero-offered-by-secret-network-or-thorchain)
+- [How is this different from "wrapped" tokens of Monero offered by Secret Network or THORChain?](#how-is-this-different-from-wrapped-tokens-of-monero-offered-by-secret-network-or-thorchain)
 - [What can I do with WOWX?](#what-can-i-do-with-wowx)
 - [Where can I buy WOWX?](#where-can-i-buy-wowx)
 - [Was there a presale or public sale?](#was-there-a-presale-or-public-sale)
@@ -24,7 +24,7 @@ WOWX is a [simple ERC-20 token](https://github.com/wownerox/meta/blob/main/contr
 ## What is the difference between WOW and WOWX?
 Wownero (WOW) is privacy-centric memecoin with a [Monero](https://www.getmonero.org/get-started/what-is-monero/) codebase that was [fairly launched on 1 April 2018](https://bitcointalk.org/index.php?topic=3088712.0). It uses a [RandomX Proof-of-Work](https://www.monerooutreach.org/stories/RandomX.html) algorithm, which is optimized for general-purpose CPU mining. WowneroX (WOWX) is an ERC-20 token running on top of the the [Avalanche network](https://www.avax.network), which uses a [Poof-of-Stake](https://support.avax.network/en/articles/4587355-how-does-proof-of-stake-work) consensus mechanism. **WOWX is not a replacement for WOW**, but an optional extension of the Wownero Project for those who would like to mess around with [DeFi](https://www.coinbase.com/learn/crypto-basics/what-is-defi), [DEX](https://www.coinbase.com/learn/crypto-basics/what-is-a-dex), [NFTs](https://www.coinbase.com/learn/crypto-basics/what-are-nfts).
 
-## How is the difference from "wrapped" tokens of Monero offered by Secret Network or THORChain?
+## How is this different from "wrapped" tokens of Monero offered by Secret Network or THORChain?
 In those platforms, users are actually buying a token in exchange for their hard earned Monero. Bridge operators pinky swear that the tokens are backed by underlying assets and they will not go all Bernie Madoff on users or get [hacked](https://www.coindesk.com/markets/2021/07/23/blockchain-protocol-thorchain-suffers-8m-hack/). With WowneroX, you are receiving free tokens for doing [wow stuff](https://github.com/wownerox/meta/issues?q=is%3Aissue+is%3Aopen+label%3Abounty) or [locking up WOW](#how-can-i-stake-wow) for a year. At all times, you have complete control over your private keys. Also, WOWX is build on a network with a [full-fledged ecosystem](https://ecosystem.avax.network/marketplace?tag=).
 
 ## What can I do with WOWX?
