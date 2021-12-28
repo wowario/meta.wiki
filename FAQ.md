@@ -11,7 +11,7 @@
 - [Where is the white paper and road map?](#where-is-the-white-paper-and-road-map)
 - [Which wallet could I use to store WOWX?](#which-wallet-could-i-use-to-store-wowx)
 - [How is the WOWX supply managed?](#which-wallet-could-i-use-to-store-wowx)
-- [How can I monitor multisig transactions coming from the supply](how-can-i-monitor-multisig-transactions-coming-from-the-supply)
+- [How can I monitor multisig transactions coming from the supply](#how-can-i-monitor-multisig-transactions-coming-from-the-supply)
 
 ---
 
