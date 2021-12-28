@@ -10,6 +10,8 @@
 - [Are WOWX transactions private?](#are-wowx-transactions-private)
 - [Where is the white paper and road map?](#where-is-the-white-paper-and-road-map)
 - [Which wallet could I use to store WOWX?](#which-wallet-could-i-use-to-store-wowx)
+- [How is the WOWX supply managed?](#which-wallet-could-i-use-to-store-wowx)
+- [How can I monitor multisig transactions coming from the supply](how-can-i-monitor-multisig-transactions-coming-from-the-supply)
 
 ---
 
@@ -50,3 +52,17 @@ You must be new around here. The [white paper](https://wownero.org/whitepaper.pd
 You could use [MetaMask](https://support.avax.network/en/articles/4626956-how-do-i-set-up-metamask-on-avalanche) or [Avalanche's official web wallet](https://wallet.avax.network). Click on "Import tokens" or "Add Token" and enter WOWX Token Contract Address, which is `0xba5dc7e77d150816b758e9826fcad2d74820e379`. 
 
 It is also possible to use [Ledger Nano S or Nano X with Avalanche](https://docs.avax.network/build/tutorials/platform/setup-your-ledger-nano-s-with-avalanche).
+
+## How is the WOWX supply managed?
+200 million WOWX was minted directly to a [Gnosis Safe](https://help.gnosis-safe.io/en/articles/3876456-what-is-gnosis-safe) [multisig](https://academy.binance.com/en/articles/what-is-a-multisig-wallet) wallet. After the supply was minted, the minting function was disabled by time locking the contract for 1337 years and the original owner of the ERC-20 and timelock contracts resigned the admin role, which in effect caps the supply and makes the contracts self-governing. The multisig group is made up of members of the **Citadel of United Nero Technologists and Scholars**, who are contributors and enthusiasts of the [Wownero Project](https://wownero.org). When a fund disbursement proposal is made, the C.U.N.T.S. vote whether or not to authorize the transaction by signing the transaction with their private key. A majority of signatures is needed to execute the transaction.
+
+## How can I monitor multisig transactions coming from the supply? 
+Anyone can import the multisig wallet into [Gnosis Safe](https://gnosis-safe.io) as a read-only wallet to view all transactions and pending disbursement proposals. Only owners listed in the multsig contract have write access and [more owners could be added](https://help.gnosis-safe.io/en/articles/3950657-add-owners) to increase the size of the group.
+
+To load the multsig,
+- go to https://gnosis-safe.io/app/load 
+- switch network to Avalanche
+- add safe wallet name: wownerox
+- add safe wallet address: `0x28A32244A2075d204C625FB825Ead7BcB4EfDd90`
+- name addresses (optional)
+- click on add wallet
