@@ -12,7 +12,7 @@
 - [Which wallet could I use to store WOWX?](#which-wallet-could-i-use-to-store-wowx)
 - [How is the WOWX supply managed?](#how-is-the-wowx-supply-managed)
 - [How can I monitor multisig transactions coming from the supply](#how-can-i-monitor-multisig-transactions-coming-from-the-supply)
-- [How could I audit the supply?](how-could-i-audit-the-supply)
+- [How could I audit the supply?](#how-could-i-audit-the-supply)
 
 ---
 
