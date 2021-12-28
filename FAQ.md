@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 - [What is WOWX?](#what-is-wowx)
-- [What is the difference between WOW and WOWX?](#what-is-difference-between-wow-and-wowx)
+- [What is the difference between WOW and WOWX?](#what-is-the-difference-between-wow-and-wowx)
 - [How is the difference from "wrapped" tokens of Monero offered by Secret Network or THORChain?](#how-is-the-difference-from-wrapped-tokens-of-monero-offered-by-secret-network-or-thorchain)
 - [What can I do with WOWX?](#what-can-i-do-with-wowx)
 - [Where can I buy WOWX?](#where-can-i-buy-wowx)
