@@ -10,7 +10,7 @@
 - [Are WOWX transactions private?](#are-wowx-transactions-private)
 - [Where is the white paper and road map?](#where-is-the-white-paper-and-road-map)
 - [Which wallet could I use to store WOWX?](#which-wallet-could-i-use-to-store-wowx)
-- [How is the WOWX supply managed?](#which-wallet-could-i-use-to-store-wowx)
+- [How is the WOWX supply managed?](#how-is-the-wowx-supply-managed)
 - [How can I monitor multisig transactions coming from the supply](#how-can-i-monitor-multisig-transactions-coming-from-the-supply)
 
 ---
@@ -38,8 +38,39 @@ No.
 200 million capped supply, 80% rewards, 20% development bounties
 
 ## How can I stake WOW?
+This staking method is non-custodial, meaning you have compete control over your private keys. **1,000 WOW** is the minimum amount needed to earn rewards from staking. 
 
-Follow these [directions](https://forum.wownero.com/t/how-to-stake-wow-and-claim-100-apy-rewards/1042).
+You will need to have two wallets: a new wallet, which will be used to lock the funds in (“wallet A”) and a second wallet with some WOW (“wallet B”). Do not use wallet A for ordinary transactions, think of wallet A more as a “CD account”.
+
+- Download [latest binaries](https://git.wownero.com/wownero/wownero/releases)
+- Open terminal, run `wownerod` to sync with network (takes about 30 minutes)
+- Once synced, open new terminal tab, run `wownero-wallet-cli`, create a new wallet (“wallet A”), write down the seed and keep it safe offline just in case your need to recover the wallet!
+- In another tab, open a second wallet with some WOW (“wallet B”) (you could also send from [Wowlet](https://git.wownero.com/wowlet/wowlet/releases) or [Wonerujo](https://play.google.com/store/apps/details?id=com.m2049r.wowwallet) mobile wallet)
+- From wallet B, transfer the amount you would like to lock + some change to cover the transaction fees (something like 0.05 WOW) to wallet A
+- Go back to wallet A, wait for the transaction to be confirmed (takes about 15 minutes, but could take up to an hour depending on network activity)
+- Once transaction balance is “unlocked” (type refresh and balance to check status), lock the whole balance of wallet A for 1 year (10,5192 blocks) by sending the balance back to the same wallet. Type address to see wallet’s main address and then enter:
+
+> locked_sweep_all ADDRESS 105192
+
+- Confirm the transaction (carefully check the address and number of blocks) and then take note of the transaction ID (“TXID”). The WOW is sent back to the wallet A, but the amount will be locked for 1 year. After the time has elapse, the WOW is automatically released and spendable again, at which point you could sweep out the balance or re-lock balance for another year.
+- Now you will need to get the transaction key (“TXKEY”) using the TXID
+
+> get_tx_key TXID
+
+- You are done with the wallet part. Type save and exit
+
+- Set up [MetaMask on Avalanche](https://support.avax.network/en/articles/4626956-how-do-i-set-up-metamask-on-avalanche) and [Tor browser](https://www.torproject.org/download/)
+- Open the Tor browser and go to:
+
+> http://li4gteemkkrnwwbc4hnrlq2vrvm2bpx3dzlrff2aggj7wihq66hfsbyd.onion:4006
+
+- Submit the following information:
+   - TXID
+   - TXKEY
+   - Main address of wallet A
+   - your Avalanche C-chain address
+
+- Once the transaction is [approved by the multsig group](#how-is-the-wowx-supply-managed), 1:1 tokens will be sent to your Avalanche address
 
 ## Are WOWX transactions private?
 
