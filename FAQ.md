@@ -3,12 +3,13 @@
 - [What is the difference between WOW and WOWX?](#what-is-the-difference-between-wow-and-wowx)
 - [How is this different from "wrapped" tokens of Monero offered by Secret Network or THORChain?](#how-is-this-different-from-wrapped-tokens-of-monero-offered-by-secret-network-or-thorchain)
 - [What can I do with WOWX?](#what-can-i-do-with-wowx)
+- [How can I create a liquidity pool with WOWX?](#how-can-i-create-a-liquidity-pool-with-wowx)
 - [Where can I buy WOWX?](#where-can-i-buy-wowx)
 - [Was there a presale or public sale?](#was-there-a-presale-or-public-sale)
 - [Was there a founder's reward?](#was-there-a-founders-reward)
 - [What is the tokenomics?](#what-is-the-tokenomics)
 - [How can I stake WOW?](#how-can-i-stake-wow)
-- [Can I stake more WOW using the same wallet?](#can-i-stake-wow-using-the-same-wallet)
+- [Can I stake more WOW using the same wallet?](#can-i-stake-more-wow-using-the-same-wallet)
 - [Are WOWX transactions private?](#are-wowx-transactions-private)
 - [Where is the white paper and road map?](#where-is-the-white-paper-and-road-map)
 - [Which wallet could I use to store WOWX?](#which-wallet-could-i-use-to-store-wowx)
@@ -30,6 +31,10 @@ In those platforms, users are actually buying a token in exchange for their hard
 
 ## What can I do with WOWX?
 Whatever you can do with any other ERC-20 token. The asset is on a permissionless system, it is up to you brah.
+
+## How can I create a liquidity pool with WOWX?
+
+Anyone can create a liquidity pool for any trading pair (AVAX, WBTC, WETH, USDC, etc.) on any [DEX](https://www.coinbase.com/learn/crypto-basics/what-is-a-dex), which has integrated the [Avalanche](https://www.avax.network) network. You would need to fund both sides of a trading pair. In other words, if you would like to establish a WOWX/WETH pool, you would need to put up both WOWX and WETH assets. The amount and proportional split between pairs is up to you. [WOWX's logo](https://raw.githubusercontent.com/wownerox/meta/main/logo.png) has been submitted for inclusion to the the token lists of [Embr](https://embr.finance), [Pangolin](https://pangolin.exchange), and [Trader Joe](https://traderjoexyz.com/#/home).
 
 ## Where can I buy WOWX?
 Like love, you can not buy WOWX. It is earned by [doing development work](https://github.com/wownerox/meta/issues?q=is%3Aissue+is%3Aopen+label%3Abounty) or [locking WOW for a year](#how-can-i-stake-wow) in your wallet.
