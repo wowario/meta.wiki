@@ -43,17 +43,19 @@ No.
 200 million capped supply, 80% rewards, 20% development bounties
 
 ## How can I stake WOW?
-This staking method is non-custodial, meaning you have compete control over your private keys. **1,000 WOW** is the minimum amount needed to earn rewards from staking. 
+This staking method is non-custodial, meaning you have compete control over your private keys.
+
+**1,000 WOW** is the minimum amount needed to earn rewards from staking. 
 
 You will need to have two wallets: a new wallet, which will be used to lock the funds in (“wallet A”) and a second wallet with some WOW (“wallet B”). Do not use wallet A for ordinary transactions, think of wallet A more as a “CD account”.
 
 - Download [latest binaries](https://git.wownero.com/wownero/wownero/releases)
 - Open terminal, run `wownerod` to sync with network (takes about 30 minutes)
-- Once synced, open new terminal tab, run `wownero-wallet-cli`, create a new wallet (“wallet A”), write down the seed and keep it safe offline just in case your need to recover the wallet!
+- Once synced, open new terminal tab, run `wownero-wallet-cli`, create a new wallet (“wallet A”), **write down the seed** and keep it safe offline just in case your need to recover the wallet!
 - In another tab, open a second wallet with some WOW (“wallet B”) (you could also send from [Wowlet](https://git.wownero.com/wowlet/wowlet/releases) or [Wonerujo](https://play.google.com/store/apps/details?id=com.m2049r.wowwallet) mobile wallet)
 - From wallet B, transfer the amount you would like to lock + some change to cover the transaction fees (something like 0.05 WOW) to wallet A
 - Go back to wallet A, wait for the transaction to be confirmed (takes about 15 minutes, but could take up to an hour depending on network activity)
-- Once transaction balance is “unlocked” (type refresh and balance to check status), lock the whole balance of wallet A for 1 year (10,5192 blocks) by sending the balance back to the same wallet. Type address to see wallet’s main address and then enter:
+- Once transaction balance is “unlocked” (type refresh and balance to check status), lock the whole balance of wallet A for 1 year (10,5192 blocks) by sending the balance back to the same wallet. Type `address` to see wallet’s main address and then enter:
 
 > locked_sweep_all ADDRESS 105192
 
@@ -62,7 +64,7 @@ You will need to have two wallets: a new wallet, which will be used to lock the 
 
 > get_tx_key TXID
 
-- You are done with the wallet part. Type save and exit
+- You are done with the wallet part. Type `save` and `exit`
 
 - Set up [MetaMask on Avalanche](https://support.avax.network/en/articles/4626956-how-do-i-set-up-metamask-on-avalanche) and [Tor browser](https://www.torproject.org/download/)
 - Open the Tor browser and go to:
@@ -75,7 +77,7 @@ You will need to have two wallets: a new wallet, which will be used to lock the 
    - Main address of wallet A
    - your Avalanche C-chain address
 
-- Once the transaction is [approved by the multsig group](#how-is-the-wowx-supply-managed), 1:1 tokens will be sent to your Avalanche address
+- Once the transaction is [approved by the multsig group](#how-is-the-wowx-supply-managed) (could take a day or two.. we are herding cats here), 1:1 tokens will be sent to your Avalanche address.
 
 ## Are WOWX transactions private?
 
@@ -90,7 +92,7 @@ You could use [MetaMask](https://support.avax.network/en/articles/4626956-how-do
 It is also possible to use [Ledger Nano S or Nano X with Avalanche](https://docs.avax.network/build/tutorials/platform/setup-your-ledger-nano-s-with-avalanche).
 
 ## How is the WOWX supply managed?
-200 million WOWX was minted directly to a [Gnosis Safe](https://help.gnosis-safe.io/en/articles/3876456-what-is-gnosis-safe) [multisig](https://academy.binance.com/en/articles/what-is-a-multisig-wallet) wallet. After the supply was minted, the minting function was disabled by time locking the contract for 1337 years and the original owner of the ERC-20 and timelock contracts resigned the admin role, which in effect caps the supply and makes the contracts self-governing. The multisig group is made up of members of the **Citadel of United Nero Technologists and Scholars**, who are contributors and enthusiasts of the [Wownero Project](https://wownero.org). When a fund disbursement proposal is made, the C.U.N.T.S. vote whether or not to authorize the transaction by signing the transaction with their private key. A majority of signatures is needed to execute the transaction.
+200 million WOWX was minted directly to a [Gnosis Safe](https://help.gnosis-safe.io/en/articles/3876456-what-is-gnosis-safe) [multisig](https://academy.binance.com/en/articles/what-is-a-multisig-wallet) wallet and the minting function was disabled by time locking the contract for 1337 years. The original owner of the ERC-20 and timelock contracts resigned the admin role, which in effect caps the supply and makes the contracts self-governing. The multisig group is made up of members of the **Citadel of United Nero Technologists and Scholars**, who are contributors and enthusiasts of the [Wownero Project](https://wownero.org). When a fund disbursement proposal is made, the C.U.N.T.S. vote whether or not to authorize the transaction by signing the transaction with their private key. A majority of signatures is needed to execute the transaction.
 
 ## How can I monitor multisig transactions coming from the supply? 
 Anyone can import the multisig wallet into [Gnosis Safe](https://gnosis-safe.io) as a read-only wallet to view all transactions and pending disbursement proposals. Only owners listed in the multsig contract have write access and [more owners could be added](https://help.gnosis-safe.io/en/articles/3950657-add-owners) to increase the size of the group.
@@ -100,7 +102,7 @@ To load the multsig,
 - switch network to Avalanche
 - add safe wallet name: wownerox
 - add safe wallet address: `0x28A32244A2075d204C625FB825Ead7BcB4EfDd90`
-- name addresses (optional)
+- name addresses (optional, names are stored locally and never shared with Gnosis or any third parties)
 - click on add wallet
 
 ## How could I audit the supply?
