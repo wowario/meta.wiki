@@ -8,6 +8,7 @@
 - [Was there a founder's reward?](#was-there-a-founders-reward)
 - [What is the tokenomics?](#what-is-the-tokenomics)
 - [How can I stake WOW?](#how-can-i-stake-wow)
+- [Can I stake more WOW using the same wallet?](#can-i-stake-wow-using-the-same-wallet)
 - [Are WOWX transactions private?](#are-wowx-transactions-private)
 - [Where is the white paper and road map?](#where-is-the-white-paper-and-road-map)
 - [Which wallet could I use to store WOWX?](#which-wallet-could-i-use-to-store-wowx)
@@ -78,6 +79,14 @@ You will need to have two wallets: a new wallet, which will be used to lock the 
    - your Avalanche C-chain address
 
 - Once the transaction is [approved by the multsig group](#how-is-the-wowx-supply-managed) (could take a day or two.. we are herding cats here), 1:1 tokens will be sent to your Avalanche address.
+
+## Can I stake more WOW using the same wallet?
+
+Yes, if after initially [staking WOW](#how-can-i-stake-wow), you would like to add more locked WOW, you can use the same wallet and run the `locked_sweep_all ADDRESS 105192` command again. 
+
+Be sure to submit the new `TXID` and `TXKEY` data to:
+
+> http://li4gteemkkrnwwbc4hnrlq2vrvm2bpx3dzlrff2aggj7wihq66hfsbyd.onion:4006
 
 ## Are WOWX transactions private?
 
