@@ -35,7 +35,9 @@ Whatever you can do with any other ERC-20 token. The asset is on a permissionles
 
 ## How can I create a liquidity pool with WOWX?
 
-Anyone can become a liquidity provider for any trading pair (AVAX, WBTC, WETH, USDC, etc.) on any [DEX](https://www.coinbase.com/learn/crypto-basics/what-is-a-dex), which is integrated with the [Avalanche](https://www.avax.network) network. You would need to fund both sides of a trading pair. In other words, if you would like to establish a WOWX/WETH pool, you would need to supply both WOWX and WETH assets. The ratio of tokens you add will set the price of pool. [WOWX's logo](https://raw.githubusercontent.com/wownerox/meta/main/logo.png) has been submitted for inclusion to the the token lists of [Embr](https://embr.finance), [Pangolin](https://pangolin.exchange), and [Trader Joe](https://traderjoexyz.com/#/home).
+Anyone can become a liquidity provider for any trading pair (AVAX, WBTC, WETH, USDC, etc.) on any [DEX](https://www.coinbase.com/learn/crypto-basics/what-is-a-dex), which is integrated with the [Avalanche](https://www.avax.network) network. You would need to fund both sides of a trading pair. In other words, if you would like to establish a WOWX/WETH pool, you would need to supply both WOWX and WETH assets. The ratio of tokens you add will set the price of pool.
+
+[WOWX's logo](https://raw.githubusercontent.com/wownerox/meta/main/logo.png) has been submitted for inclusion to the the token lists of [Embr](https://embr.finance), [Pangolin](https://pangolin.exchange), and [Trader Joe](https://traderjoexyz.com/#/home). The WOWX token contract is: `0xba5dc7e77d150816b758e9826fcad2d74820e379`
 
 ## Where can I buy WOWX?
 Like love, you can not buy WOWX. It is earned by [doing development work](https://github.com/wownerox/meta/issues?q=is%3Aissue+is%3Aopen+label%3Abounty) or [locking WOW for a year](#how-can-i-stake-wow) in your wallet.
