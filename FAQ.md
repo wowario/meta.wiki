@@ -9,6 +9,7 @@
 - [Was there a founder's reward?](#was-there-a-founders-reward)
 - [What is the tokenomics?](#what-is-the-tokenomics)
 - [How can I stake WOW?](#how-can-i-stake-wow)
+- [Why do I need two wallets?](#why-do-i-need-two-wallets)
 - [Can I stake more WOW using the same wallet?](#can-i-stake-more-wow-using-the-same-wallet)
 - [Are WOWX transactions private?](#are-wowx-transactions-private)
 - [Where is the white paper and road map?](#where-is-the-white-paper-and-road-map)
@@ -84,6 +85,9 @@ You will need to have two wallets: a new wallet, which will be used to lock the 
    - your Avalanche C-chain address
 
 - Once the transaction is [approved by the multsig group](#how-is-the-wowx-supply-managed) (could take a day or two.. we are herding cats here), 1:1 tokens will be sent to your Avalanche address.
+
+## Why do I need two wallets?
+It is possible to use only one wallet and run the `locked_transfer` command instead of `locked_sweep_all`, but doing so will [lock any change](https://monero.stackexchange.com/a/7341) that comes from breaking up an [output](https://localmonero.co/knowledge/monero-outputs). For an example, if you have an output this is 3,000 WOW and you want to lock 1,000 WOW, the `locked_transfer` command will lock the 1,000 WOW, but will also lock the 2,000 WOW in change. It is safer to use a second wallet, which is primarily used to lock the whole balance in the wallet. In addition, since you have to share the wallet address so the public can verify the locked amount associated with a particular AVAX address, it is better privacy to segregate your normal wallet used for everyday transactions from the wallet used for locking WOW to get [traceable WOWX](#are-wowx-transactions-private).
 
 ## Can I stake more WOW using the same wallet?
 
