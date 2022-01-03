@@ -82,7 +82,7 @@ You will need to have two wallets: a new wallet, which will be used to lock the 
 
 > http://li4gteemkkrnwwbc4hnrlq2vrvm2bpx3dzlrff2aggj7wihq66hfsbyd.onion:4006
 
-- Submit the following information:
+- Wait for transaction to have at least 1 confirm (about 5-15 minutes) and then submit the following information:
    - TXID
    - TXKEY
    - Main address of wallet A
