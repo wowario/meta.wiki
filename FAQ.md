@@ -106,6 +106,8 @@ Be sure to submit the new `TXID` and `TXKEY` data to:
 
 > http://li4gteemkkrnwwbc4hnrlq2vrvm2bpx3dzlrff2aggj7wihq66hfsbyd.onion:4006
 
+Optionally, you could also use `address new`command to use a subaddress instead of the main wallet address.
+
 ## Are WOWX transactions private?
 
 Fuck no. WOWX is on a completely [transparent and traceable blockchain](https://snowtrace.io). If you need to make a private transaction, [just use Monero](https://www.getmonero.org). However, if you have some risk tolerance for operating in a transplant blockchain, you should take some steps to make it a little harder to get tracked, like:
