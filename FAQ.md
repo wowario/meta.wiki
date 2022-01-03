@@ -42,7 +42,7 @@ Anyone can become a liquidity provider for any trading pair (AVAX, WBTC, WETH, U
 [WOWX's logo](https://raw.githubusercontent.com/wownerox/meta/main/logo.png) has been submitted for inclusion to the the token lists of [Embr](https://embr.finance), [Pangolin](https://pangolin.exchange), and [Trader Joe](https://traderjoexyz.com/#/home). The WOWX token contract is: `0xba5dc7e77d150816b758e9826fcad2d74820e379`
 
 ## Where can I buy WOWX?
-Like love, you can not buy WOWX. It is earned by [doing development work](https://github.com/wownerox/meta/issues?q=is%3Aissue+is%3Aopen+label%3Abounty) or [locking WOW for a year](#how-can-i-stash-wow) in your wallet.
+Like love, you can not buy WOWX. It is earned by [doing development work](https://github.com/wownerox/meta/issues?q=is%3Aissue+is%3Aopen+label%3Abounty) or [locking at least 1,000 WOW for a year](#how-can-i-stash-wow) in your wallet.
 
 ## Was there a presale or public sale?
 No. WOWX was/is not for sale.
