@@ -66,11 +66,11 @@ You will need to have two wallets: a new wallet, which will be used to lock the 
 - In another tab, open a second wallet with some WOW (“wallet B”) (you could also send from [Wowlet](https://git.wownero.com/wowlet/wowlet/releases) or [Wonerujo](https://play.google.com/store/apps/details?id=com.m2049r.wowwallet) mobile wallet)
 - From wallet B, transfer the amount you would like to lock + some change to cover the transaction fees (something like 0.05 WOW) to wallet A
 - Go back to wallet A, wait for the transaction to be confirmed (takes about 15 minutes, but could take up to an hour depending on network activity)
-- Once transaction balance is “unlocked” (type refresh and balance to check status), lock the whole balance of wallet A for 1 year (10,5192 blocks) by sending the balance back to the same wallet. Type `address` to see wallet’s main address and then enter:
+- Once transaction balance is “unlocked” (type `refresh` and `balance` to check status), lock the whole balance of wallet A for 1 year (10,5192 blocks) by sending the balance back to the same wallet. Type `address` to see wallet’s main address and then enter:
 
 > locked_sweep_all ADDRESS 105192
 
-- Confirm the transaction (carefully check the address and number of blocks) and then take note of the transaction ID (“TXID”). The WOW is sent back to the wallet A, but the amount will be locked for 1 year. After the time has elapsed, the WOW is automatically released and spendable again, at which point you could sweep out the balance or re-lock balance for another year.
+- Confirm the transaction (carefully check the address and number of blocks) and then take note of the transaction ID (“TXID”). The WOW is sent back to the wallet A, but the amount will be locked for 1 year. After the time has elapsed, the WOW is automatically released and spendable again, at which point you could sweep out the balance or re-lock the balance for another year.
 - Now you will need to get the transaction key (“TXKEY”) using the TXID
 
 > get_tx_key TXID
@@ -105,7 +105,12 @@ Be sure to submit the new `TXID` and `TXKEY` data to:
 
 ## Are WOWX transactions private?
 
-Fuck no. WOWX is on a completely [transparent and traceable blockchain](https://snowtrace.io). If you need to make a private transaction, [just use Monero](https://www.getmonero.org).
+Fuck no. WOWX is on a completely [transparent and traceable blockchain](https://snowtrace.io). If you need to make a private transaction, [just use Monero](https://www.getmonero.org). However, if you have some risk tolerance for operating in a transplant blockchain, you should take some steps to make it a little harder to get tracked, like:
+- Not using the same address on different blockchains. Create a brand new wallet just for AVAX/WOWX.
+- Get AVAX from a no KYC exchange
+- Try breaking the on-chain link between AVAX addresses with [Sherpa](https://sherpa.cash), which uses zkSNARKs tech similar to Zcash (with the trusted set up)
+- use a VPN
+- use Tor browser
 
 ## Where is the white paper and road map?
 You must be new around here. The [white paper](https://wownero.org/whitepaper.pdf) and the [road map](https://wownero.org/img/roadmap.jpg).
