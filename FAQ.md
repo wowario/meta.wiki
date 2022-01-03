@@ -78,11 +78,14 @@ You will need to have two wallets: a new wallet, which will be used to lock the 
 - You are done with the wallet part. Type `save` and `exit`
 
 - Set up [MetaMask on Avalanche](https://support.avax.network/en/articles/4626956-how-do-i-set-up-metamask-on-avalanche) and [Tor browser](https://www.torproject.org/download/)
+
+- Wait for stashing transaction to have at least 2 confirmations (about 10-15 minutes)
+
 - Open the Tor browser and go to:
 
 > http://li4gteemkkrnwwbc4hnrlq2vrvm2bpx3dzlrff2aggj7wihq66hfsbyd.onion:4006
 
-- Wait for transaction to have at least 1 confirm (about 5-15 minutes) and then submit the following information:
+- And then submit the following information:
    - TXID
    - TXKEY
    - Main address of wallet A
