@@ -56,7 +56,7 @@ No.
 ## How can I stash WOW?
 This stashing method is non-custodial, meaning you have compete control over your private keys.
 
-**1,000 WOW** is the minimum amount needed to earn rewards from staking. 
+**1,000 WOW** is the minimum amount needed to earn rewards from stashing. 
 
 You will need to have two wallets: a new wallet, which will be used to lock the funds in (“wallet A”) and a second wallet with some WOW (“wallet B”). Do not use wallet A for ordinary transactions, think of wallet A more as a “CD account”.
 
@@ -97,7 +97,7 @@ In addition, since you have to share the wallet address so the public can verify
 
 ## Can I stash more WOW using the same wallet?
 
-Yes, if after initially [staking WOW](#how-can-i-stash-wow), you would like to add more locked WOW, you can use the same wallet and run the `locked_sweep_all ADDRESS 105192` command again. 
+Yes, if after initially [stashing WOW](#how-can-i-stash-wow), you would like to add more locked WOW, you can use the same wallet and run the `locked_sweep_all ADDRESS 105192` command again. 
 
 Be sure to submit the new `TXID` and `TXKEY` data to:
 
