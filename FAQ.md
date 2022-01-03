@@ -91,7 +91,7 @@ You will need to have two wallets: a new wallet, which will be used to lock the 
    - Main address of wallet A
    - your Avalanche C-chain address
 
-- Once the transaction is [approved by the multsig group](#how-is-the-wowx-supply-managed) (could take a day or two.. we are herding cats here), 1:1 tokens will be sent to your Avalanche address. You can check on the status of the multisig wallet by importing it in to Gnosis Safe](#how-can-i-monitor-multisig-transactions-coming-from-the-supply).
+- Once the transaction is [approved by the multsig group](#how-is-the-wowx-supply-managed) (could take a day or two.. we are herding cats here), 1:1 tokens will be sent to your Avalanche address. You can [check on the status of pending transfers by importing the multisig wallet in to Gnosis Safe](#how-can-i-monitor-multisig-transactions-coming-from-the-supply).
 
 ## Why do I need two wallets?
 It is possible to use only one wallet and run the `locked_transfer` command instead of `locked_sweep_all`, but doing so will [lock any change](https://monero.stackexchange.com/a/7341) that comes from breaking up an [output](https://localmonero.co/knowledge/monero-outputs). For an example, if you have an output that is 3,000 WOW and you want to lock 1,000 WOW, the `locked_transfer` command will lock the 1,000 WOW, but will also lock the 2,000 WOW in change. It is safer to use a second wallet that is primarily used to lock the whole balance in the wallet. 
