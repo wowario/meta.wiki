@@ -134,7 +134,8 @@ The [ownership of the ERC-20 contract was transferred to a timelock contract](ht
 Anyone can import the multisig wallet into [Gnosis Safe](https://gnosis-safe.io) as a read-only wallet to view all transactions and pending disbursement proposals. Only owners listed in the multsig contract have write access and [more owners could be added](https://help.gnosis-safe.io/en/articles/3950657-add-owners) to increase the size of the group.
 
 To load the multsig,
-- go to https://gnosis-safe.io/app/load 
+- go to https://gnosis-safe.io/app/load
+- connect your MetaMask wallet 
 - switch network to Avalanche
 - add safe wallet name: wownerox
 - add safe wallet address: `0x28A32244A2075d204C625FB825Ead7BcB4EfDd90`
