@@ -62,7 +62,7 @@ You will need to have two wallets: a new wallet, which will be used to lock the 
 
 - Download [latest binaries](https://git.wownero.com/wownero/wownero/releases)
 - Open terminal, run `wownerod` to sync with network (takes about 30 minutes)
-- Once synced, open new terminal tab, run `wownero-wallet-cli`, create a new wallet (“wallet A”), **write down the seed** and keep it safe offline just in case your need to recover the wallet!
+- Once synced, open new terminal tab, run `wownero-wallet-cli`, create a new wallet (“wallet A”), **write down the seed** and keep it safe offline just in case you need to recover the wallet!
 - In another tab, open a second wallet with some WOW (“wallet B”) (you could also send from [Wowlet](https://git.wownero.com/wowlet/wowlet/releases) or [Wonerujo](https://play.google.com/store/apps/details?id=com.m2049r.wowwallet) mobile wallet)
 - From wallet B, transfer the amount you would like to lock + some change to cover the transaction fees (something like 0.05 WOW) to wallet A
 - Go back to wallet A, wait for the transaction to be confirmed (takes about 15 minutes, but could take up to an hour depending on network activity)
