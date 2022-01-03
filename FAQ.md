@@ -137,7 +137,7 @@ To load the multsig,
 - click on add wallet
 
 ## How could I audit the supply?
-As WOWX is on a transparent [blockchain](https://support.avax.network/en/articles/4064677-what-is-a-blockchain), you can see all transactions and circulating supply in the [SnowTrace](https://snowtrace.io) [block explorer](https://support.avax.network/en/articles/4587096-what-is-a-block-explorer). The WOWX contract is located [here](https://snowtrace.io/token/0xba5dc7e77d150816b758e9826fcad2d74820e379) and the multisig wallet [here](https://snowtrace.io/address/0x28A32244A2075d204C625FB825Ead7BcB4EfDd90). 
+As WOWX is on a transparent [blockchain](https://support.avax.network/en/articles/4064677-what-is-a-blockchain), you can [see all transactions and circulating supply](https://snowtrace.io/token/0xba5dc7e77d150816b758e9826fcad2d74820e379) in the [block explorer](https://support.avax.network/en/articles/4587096-what-is-a-block-explorer). The multisig wallet is located [here](https://snowtrace.io/address/0x28A32244A2075d204C625FB825Ead7BcB4EfDd90). 
 
 For checking stashed WOW, the process is a little different given that Wownero has an obfuscated blockchain based on [Monero tech](https://www.getmonero.org/get-started/what-is-monero/), which is optionally transparent.
 - Set up [Tor browser](https://www.torproject.org/download/)
