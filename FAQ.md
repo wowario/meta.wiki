@@ -8,9 +8,9 @@
 - [Was there a presale or public sale?](#was-there-a-presale-or-public-sale)
 - [Was there a founder's reward?](#was-there-a-founders-reward)
 - [What is the tokenomics?](#what-is-the-tokenomics)
-- [How can I stake WOW?](#how-can-i-stake-wow)
+- [How can I stash WOW?](#how-can-i-stash-wow)
 - [Why do I need two wallets?](#why-do-i-need-two-wallets)
-- [Can I stake more WOW using the same wallet?](#can-i-stake-more-wow-using-the-same-wallet)
+- [Can I stash more WOW using the same wallet?](#can-i-stash-more-wow-using-the-same-wallet)
 - [Are WOWX transactions private?](#are-wowx-transactions-private)
 - [Where is the white paper and road map?](#where-is-the-white-paper-and-road-map)
 - [Which wallet could I use to store WOWX?](#which-wallet-could-i-use-to-store-wowx)
@@ -30,7 +30,7 @@ Wownero (WOW) is privacy-centric memecoin with a [Monero](https://www.getmonero.
 ## How is this different from "wrapped" tokens of Monero offered by Secret Network, Ren Protocol, or THORChain?
 In those pure bullshit platforms, users are actually buying an "I.O.U." token in exchange for their hard earned Monero and paying "liquidity" fees to their token bag holders. Bridge operators pinky swear that the tokens are backed by underlying assets and they will not go all Bernie Madoff on users or get [hacked](https://www.coindesk.com/markets/2021/07/23/blockchain-protocol-thorchain-suffers-8m-hack/). 
 
-With WowneroX, you are receiving **FREE** tokens for doing [wow stuff](https://github.com/wownerox/meta/issues?q=is%3Aissue+is%3Aopen+label%3Abounty) or [locking up WOW](#how-can-i-stake-wow) for a year ([double your fun](https://www.youtube.com/watch?v=IpEaFT1-kbU)). At all times, you have complete control over your private keys. Also, WOWX is built on a network with a [full-fledged ecosystem](https://ecosystem.avax.network/marketplace?tag=).
+With WowneroX, you are receiving **FREE** tokens for doing [wow stuff](https://github.com/wownerox/meta/issues?q=is%3Aissue+is%3Aopen+label%3Abounty) or [locking up WOW](#how-can-i-stash-wow) for a year ([double your fun](https://www.youtube.com/watch?v=IpEaFT1-kbU)). At all times, you have complete control over your private keys. Also, WOWX is built on a network with a [full-fledged ecosystem](https://ecosystem.avax.network/marketplace?tag=).
 
 ## What can I do with WOWX?
 Whatever you can do with any other ERC-20 token. The asset is on a permissionless system, it is up to you brah.
@@ -42,7 +42,7 @@ Anyone can become a liquidity provider for any trading pair (AVAX, WBTC, WETH, U
 [WOWX's logo](https://raw.githubusercontent.com/wownerox/meta/main/logo.png) has been submitted for inclusion to the the token lists of [Embr](https://embr.finance), [Pangolin](https://pangolin.exchange), and [Trader Joe](https://traderjoexyz.com/#/home). The WOWX token contract is: `0xba5dc7e77d150816b758e9826fcad2d74820e379`
 
 ## Where can I buy WOWX?
-Like love, you can not buy WOWX. It is earned by [doing development work](https://github.com/wownerox/meta/issues?q=is%3Aissue+is%3Aopen+label%3Abounty) or [locking WOW for a year](#how-can-i-stake-wow) in your wallet.
+Like love, you can not buy WOWX. It is earned by [doing development work](https://github.com/wownerox/meta/issues?q=is%3Aissue+is%3Aopen+label%3Abounty) or [locking WOW for a year](#how-can-i-stash-wow) in your wallet.
 
 ## Was there a presale or public sale?
 No. WOWX was/is not for sale.
@@ -53,8 +53,8 @@ No.
 ## What is the tokenomics?
 200 million capped supply, 80% rewards, 20% development bounties
 
-## How can I stake WOW?
-This staking method is non-custodial, meaning you have compete control over your private keys.
+## How can I stash WOW?
+This stashing method is non-custodial, meaning you have compete control over your private keys.
 
 **1,000 WOW** is the minimum amount needed to earn rewards from staking. 
 
@@ -95,9 +95,9 @@ It is possible to use only one wallet and run the `locked_transfer` command inst
 
 In addition, since you have to share the wallet address so the public can verify the locked amount associated with a particular AVAX address, it is better privacy to segregate your normal wallet used for everyday transactions from the wallet used for locking WOW to get WOWX given that WOWX is totally [traceable](#are-wowx-transactions-private).
 
-## Can I stake more WOW using the same wallet?
+## Can I stash more WOW using the same wallet?
 
-Yes, if after initially [staking WOW](#how-can-i-stake-wow), you would like to add more locked WOW, you can use the same wallet and run the `locked_sweep_all ADDRESS 105192` command again. 
+Yes, if after initially [staking WOW](#how-can-i-stash-wow), you would like to add more locked WOW, you can use the same wallet and run the `locked_sweep_all ADDRESS 105192` command again. 
 
 Be sure to submit the new `TXID` and `TXKEY` data to:
 
@@ -137,7 +137,7 @@ To load the multsig,
 ## How could I audit the supply?
 As WOWX is on a transparent [blockchain](https://support.avax.network/en/articles/4064677-what-is-a-blockchain), you can see all transactions and circulating supply in the [SnowTrace](https://snowtrace.io) [block explorer](https://support.avax.network/en/articles/4587096-what-is-a-block-explorer). The WOWX contract is located [here](https://snowtrace.io/token/0xba5dc7e77d150816b758e9826fcad2d74820e379) and the multisig wallet [here](https://snowtrace.io/address/0x28A32244A2075d204C625FB825Ead7BcB4EfDd90). 
 
-For checking staked WOW, the process is a little different given that Wownero has an obfuscated blockchain based on [Monero tech](https://www.getmonero.org/get-started/what-is-monero/), which is optionally transparent.
+For checking stashed WOW, the process is a little different given that Wownero has an obfuscated blockchain based on [Monero tech](https://www.getmonero.org/get-started/what-is-monero/), which is optionally transparent.
 - Set up [Tor browser](https://www.torproject.org/download/)
 - Open the Tor browser and go to:
 
@@ -146,7 +146,7 @@ For checking staked WOW, the process is a little different given that Wownero ha
 - Download [latest binaries](https://git.wownero.com/wownero/wownero/releases)
 - Open terminal, run `wownerod` to sync with network (takes about 30 minutes)
 - Once synced, open new terminal tab, open any wallet with `wownero-wallet-cli` (can be a new wallet or one of your old wallets.. it doesn't matter)
-- Using the data in the WowneroX Stake List, you can independently verify the locked amount by running this command for each entry in `wownero-wallet-cli`
+- Using the data in the WowneroX Stash List, you can independently verify the locked amount by running this command for each entry in `wownero-wallet-cli`
 
 > check_tx_key TXID TXKEY ADDRESS
 
