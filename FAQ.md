@@ -162,7 +162,7 @@ For checking stashed WOW, the process is a little different given that Wownero h
 To calculate when the WOW amount would be unlocked, in `wownerod`, enter `print_tx TXID +json`. Subtract the unlock_time number from the current block height, multiply by 5, divide by 60, and then divide by 24 to get the number of days left.
 
 ## How to fix "Known ring does not include the spent output" internal error
-This happens when you have some old wallet with "dust" outputs.
+This happens when you have an old wallet with some "dust" outputs.
 
 To fix the error:
 - delete `~/.wow-shared-ringdb` hidden folder (in windows, `C:\ProgramData\wow-shared-ringdb`)
