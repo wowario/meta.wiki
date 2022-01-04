@@ -17,7 +17,7 @@
 - [How is the WOWX supply managed?](#how-is-the-wowx-supply-managed)
 - [How can I monitor multisig transactions coming from the supply](#how-can-i-monitor-multisig-transactions-coming-from-the-supply)
 - [How could I audit the supply?](#how-could-i-audit-the-supply)
-- [How to fix "Known ring does not include the spent output" internal error](how-to-fix-Known-ring-does-not-include-the-spent-output-internal-error)
+- [How to fix "Known ring does not include the spent output" internal error](#how-to-fix-known-ring-does-not-include-the-spent-output-internal-error)
 
 ---
 
