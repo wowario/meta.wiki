@@ -1,6 +1,7 @@
 # Frequently Asked Questions
 - [What is WOWX?](#what-is-wowx)
 - [What is the difference between WOW and WOWX?](#what-is-the-difference-between-wow-and-wowx)
+- [Is WOWX replacing WOW?](#is-wowx-replacing-wow)
 - [How is this different from "wrapped" tokens of Monero offered by Secret Network, Ren Protocol, or THORChain?](#how-is-this-different-from-wrapped-tokens-of-monero-offered-by-secret-network-ren-protocol-or-thorchain)
 - [What can I do with WOWX?](#what-can-i-do-with-wowx)
 - [How can I create a liquidity pool with WOWX?](#how-can-i-create-a-liquidity-pool-with-wowx)
@@ -26,7 +27,10 @@
 WOWX is a [simple ERC-20 token](https://github.com/wownerox/meta/blob/main/contracts/wowx.sol) based on the [Open Zeppelin](https://openzeppelin.com) standard, which was [launched](https://snowtrace.io/tx/0xb970f7292b168dd728a9208c44dceb0fdd96fecf2cb0fc7fc470ebaac0f21d90#eventlog) on the [Avalanche network](https://www.avax.network/). It is a governance/utility token, which will eventually be used for [voting on proposals](https://github.com/wownerox/meta/issues/4).
 
 ## What is the difference between WOW and WOWX?
-Wownero (WOW) is privacy-centric memecoin with a [Monero](https://www.getmonero.org/get-started/what-is-monero/) codebase that was [fairly launched on 1 April 2018](https://bitcointalk.org/index.php?topic=3088712.0). It uses a [RandomX Proof-of-Work](https://www.monerooutreach.org/stories/RandomX.html) algorithm, which is optimized for general-purpose CPU mining. WowneroX (WOWX) is an ERC-20 token running on top of the the [Avalanche network](https://www.avax.network), which uses a [Proof-of-Stake](https://support.avax.network/en/articles/4587355-how-does-proof-of-stake-work) consensus mechanism. **WOWX is not a replacement for WOW**, but an optional extension of the Wownero Project for those who would like to mess around with [DeFi](https://www.coinbase.com/learn/crypto-basics/what-is-defi), [DEX](https://www.coinbase.com/learn/crypto-basics/what-is-a-dex), [NFTs](https://www.coinbase.com/learn/crypto-basics/what-are-nfts).
+Wownero (WOW) is privacy-centric memecoin with a [Monero](https://www.getmonero.org/get-started/what-is-monero/) codebase that was [fairly launched on 1 April 2018](https://bitcointalk.org/index.php?topic=3088712.0). It uses a [RandomX Proof-of-Work](https://www.monerooutreach.org/stories/RandomX.html) algorithm, which is optimized for general-purpose CPU mining. WowneroX (WOWX) is an ERC-20 token running on top of the the [Avalanche network](https://www.avax.network), which uses a [Proof-of-Stake](https://support.avax.network/en/articles/4587355-how-does-proof-of-stake-work) consensus mechanism. 
+
+## Is WOWX replacing WOW?
+No, WOWX is NOT a replacement for WOW. WOWX is an **optional** extension of the Wownero Project for those who would like to mess around with [DeFi](https://www.coinbase.com/learn/crypto-basics/what-is-defi), [DEX](https://www.coinbase.com/learn/crypto-basics/what-is-a-dex), [NFTs](https://www.coinbase.com/learn/crypto-basics/what-are-nfts). If you don't care much for such stuff, you can ignore WOWX. Everything will be same for WOW, nothing is changing.
 
 ## How is this different from "wrapped" tokens of Monero offered by Secret Network, Ren Protocol, or THORChain?
 In those pure bullshit platforms, users are actually buying an "I.O.U." token in exchange for their hard earned Monero and paying "liquidity" fees to their token bag holders. Bridge operators pinky swear that the tokens are backed by underlying assets and they will not go all Bernie Madoff on users or get [hacked](https://www.coindesk.com/markets/2021/07/23/blockchain-protocol-thorchain-suffers-8m-hack/). 
@@ -107,7 +111,7 @@ Be sure to submit the new `TXID` and `TXKEY` data to:
 
 > http://li4gteemkkrnwwbc4hnrlq2vrvm2bpx3dzlrff2aggj7wihq66hfsbyd.onion:4006
 
-Optionally, you could also use `address new`command to use a [subaddress](https://monerodocs.org/public-address/subaddress/) instead of the main wallet address.
+Optionally, you could also run `address new`command to use a [subaddress](https://monerodocs.org/public-address/subaddress/) instead of the main wallet address.
 
 ## Are WOWX transactions private?
 
