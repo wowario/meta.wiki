@@ -17,6 +17,7 @@
 - [How is the WOWX supply managed?](#how-is-the-wowx-supply-managed)
 - [How can I monitor multisig transactions coming from the supply](#how-can-i-monitor-multisig-transactions-coming-from-the-supply)
 - [How could I audit the supply?](#how-could-i-audit-the-supply)
+- [How to fix "Known ring does not include the spent output" internal error](how-to-fix-Known-ring-does-not-include-the-spent-output-internal-error)
 
 ---
 
@@ -159,3 +160,16 @@ For checking stashed WOW, the process is a little different given that Wownero h
 > check_tx_key TXID TXKEY ADDRESS
 
 To calculate when the WOW amount would be unlocked, in `wownerod`, enter `print_tx TXID +json`. Subtract the unlock_time number from the current block height, multiply by 5, divide by 60, and then divide by 24 to get the number of days left.
+
+## How to fix "Known ring does not include the spent output" internal error
+This happens when you have some old wallet with "dust" outputs.
+
+To fix the error:
+- delete `~/.wow-shared-ringdb` hidden folder (in windows, `C:\ProgramData\wow-shared-ringdb`)
+- download [latest binaries](https://git.wownero.com/wownero/wownero/releases)
+- run `wownerod` and wait until it is synced
+- once synced, make a new wallet with the 25 word mnemonic seed of the old wallet by running:
+
+> wownero-wallet-cli --restore-deterministic-wallet
+
+enter new name for wallet and restore from height `0`
