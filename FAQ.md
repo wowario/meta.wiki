@@ -168,8 +168,16 @@ To fix the error:
 - delete `~/.wow-shared-ringdb` hidden folder (in windows, `C:\ProgramData\wow-shared-ringdb`)
 - download [latest binaries](https://git.wownero.com/wownero/wownero/releases)
 - run `wownerod` and wait until it is synced
-- once synced, make a new wallet with the 25 word mnemonic seed of the old wallet by running:
+- once synced, make a restore the wallet with the 25 word mnemonic seed by running:
 
 > wownero-wallet-cli --restore-deterministic-wallet
 
 enter new name for wallet and restore from height `0`
+
+- Once restored, you can consolidate the small outputs by making a brand new wallet and sweeping out the balance from the old wallet
+
+> sweep_all ADDRESS
+
+- if you get an error, try sending smaller amounts to the new wallet
+
+> transfer ADDRESS AMOUNT
