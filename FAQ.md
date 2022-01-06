@@ -19,7 +19,7 @@
 - [How can I monitor multisig transactions coming from the supply](#how-can-i-monitor-multisig-transactions-coming-from-the-supply)
 - [How could I audit the supply?](#how-could-i-audit-the-supply)
 - [How to fix "Known ring does not include the spent output" internal error](#how-to-fix-known-ring-does-not-include-the-spent-output-internal-error)
-- [I haven't received my WOWX yet, where is it?]
+- [I haven't received my WOWX yet, where is it?](#i-havent-received-my-wowx-yet-where-is-it)
 
 ---
 
@@ -183,9 +183,15 @@ enter new name for wallet and restore from height `0`
 
 ## I haven't received my WOWX yet, where is it?
 First verify if the WOW transaction has has been confirmed in the block explorer using the TXID
+
 > https://explore.wownero.com
+
 And then check if your info has been added to the Stash List:
+
 > http://li4gteemkkrnwwbc4hnrlq2vrvm2bpx3dzlrff2aggj7wihq66hfsbyd.onion:4006/list
+
 If your info is on the list, check if the WOWX transaction is pending in the multisig wallet
+
 > https://gnosis-safe.io/app/avax:0x28A32244A2075d204C625FB825Ead7BcB4EfDd90/transactions/queue
-If your WOWX transaction is not pending yet, wait a day or two for it the be added. This process is done manually and we would have to wait for someone in the multisig group to queue up the transaction. Once the transaction is queued, the required signature threshold must be met before the transaction becomes executable. This could take some time since members of the multisig group are volunteers and busy people. Let the transaction marinate a bit, it will eventually be sent out.
+
+If your WOWX transaction is not pending yet, wait a day or two for it the be added. This process is done manually and we would have to wait for someone in the multisig group to queue up the transaction. Once the transaction is queued, the required signature threshold must be met before the transaction becomes executable. This could take some time since members of the multisig group are volunteers and busy people. Let the transaction marinate a bit, it will be sent out... eventually.
