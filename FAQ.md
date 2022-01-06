@@ -194,7 +194,7 @@ If your info is on the list, check if the WOWX transaction is pending in the mul
 
 > https://gnosis-safe.io/app/avax:0x28A32244A2075d204C625FB825Ead7BcB4EfDd90/transactions/queue
 
-If your WOWX transaction is not pending yet, wait a day or two for it the be added. This process is done manually and we would have to wait for someone in the multisig group to queue up the transaction. Once the transaction is queued, the required signature threshold must be met before the transaction becomes executable. This could take some time since members of the multisig group are volunteers and busy people. Let the transaction marinate a bit, it will be sent out... eventually.
+If your WOWX transaction is not pending yet, wait a day or two for it to be added. This process is done manually and we would have to wait for someone in the multisig group to queue up the transaction. Once the transaction is queued, the required signature threshold must be met before the transaction becomes executable. This could take some time since members of the multisig group are volunteers and busy people. Let the transaction marinate a bit, it will be sent out... eventually.
 
 If you see the WOWX transaction has been sent out from the multisig wallet, but you still don't see it in your MetaMask, make sure MetaMask is configured correctly. You need to [switch to the Avalanche network](https://support.avax.network/en/articles/4626956-how-do-i-set-up-metamask-on-avalanche) and then click on "Import Token". 
 
