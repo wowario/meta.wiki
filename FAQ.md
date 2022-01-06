@@ -19,6 +19,7 @@
 - [How can I monitor multisig transactions coming from the supply](#how-can-i-monitor-multisig-transactions-coming-from-the-supply)
 - [How could I audit the supply?](#how-could-i-audit-the-supply)
 - [How to fix "Known ring does not include the spent output" internal error](#how-to-fix-known-ring-does-not-include-the-spent-output-internal-error)
+- [I haven't received my WOWX yet, where is it?]
 
 ---
 
@@ -136,19 +137,21 @@ The [ownership of the ERC-20 contract was transferred to a timelock contract](ht
 [200 million WOWX was minted](https://snowtrace.io/tx/0xb970f7292b168dd728a9208c44dceb0fdd96fecf2cb0fc7fc470ebaac0f21d90) directly to a [Gnosis Safe](https://help.gnosis-safe.io/en/articles/3876456-what-is-gnosis-safe) [multisig](https://academy.binance.com/en/articles/what-is-a-multisig-wallet) wallet. The multisig group is made up of members of the **Citadel of United Nero Technologists and Scholars**, who are contributors and enthusiasts of the [Wownero Project](https://wownero.org). When a fund disbursement proposal is made, the C.U.N.T.S. vote whether or not to authorize the transaction by signing the transaction with their private key. A majority of signatures is needed to execute the transaction.
 
 ## How can I monitor multisig transactions coming from the supply? 
-Anyone can import the multisig wallet into [Gnosis Safe](https://gnosis-safe.io) as a read-only wallet to view all transactions and pending disbursement proposals. Only owners listed in the multsig contract have write access and [more owners could be added](https://help.gnosis-safe.io/en/articles/3950657-add-owners) to increase the size of the group.
+Anyone can [view the multisig contract as a read-only wallet](https://gnosis-safe.io/app/avax:0x28A32244A2075d204C625FB825Ead7BcB4EfDd90/transactions/history) to monitor all transactions and pending disbursement proposals. 
 
-To load the multsig,
+Only owners listed in the multsig contract have write access and [more owners could be added](https://help.gnosis-safe.io/en/articles/3950657-add-owners) to increase the size of the group.
+
+To load the multsig with write access,
 - go to https://gnosis-safe.io/app/load
 - connect your MetaMask wallet 
 - switch network to Avalanche
-- add safe wallet name: wownerox
+- add safe wallet name: WOWX
 - add safe wallet address: `0x28A32244A2075d204C625FB825Ead7BcB4EfDd90`
 - name addresses (optional, names are stored locally and never shared with Gnosis or any third parties)
 - click on add wallet
 
 ## How could I audit the supply?
-As WOWX is on a transparent [blockchain](https://support.avax.network/en/articles/4064677-what-is-a-blockchain), you can [see all transactions and circulating supply](https://snowtrace.io/token/0xba5dc7e77d150816b758e9826fcad2d74820e379) in the [block explorer](https://support.avax.network/en/articles/4587096-what-is-a-block-explorer). The multisig wallet is located [here](https://snowtrace.io/address/0x28A32244A2075d204C625FB825Ead7BcB4EfDd90). 
+As WOWX is on a transparent [blockchain](https://support.avax.network/en/articles/4064677-what-is-a-blockchain), you can [see all transactions and circulating supply](https://snowtrace.io/token/0xba5dc7e77d150816b758e9826fcad2d74820e379) in the [block explorer](https://support.avax.network/en/articles/4587096-what-is-a-block-explorer). The multisig wallet is located [here](https://gnosis-safe.io/app/avax:0x28A32244A2075d204C625FB825Ead7BcB4EfDd90/transactions/history). 
 
 For checking stashed WOW, the process is a little different given that Wownero has an obfuscated blockchain based on [Monero tech](https://www.getmonero.org/get-started/what-is-monero/), which is optionally transparent.
 - Set up [Tor browser](https://www.torproject.org/download/)
@@ -177,3 +180,12 @@ To fix the error:
 > wownero-wallet-cli --restore-deterministic-wallet
 
 enter new name for wallet and restore from height `0`
+
+## I haven't received my WOWX yet, where is it?
+First verify if the WOW transaction has has been confirmed in the block explorer using the TXID
+> https://explore.wownero.com
+And then check if your info has been added to the Stash List:
+> http://li4gteemkkrnwwbc4hnrlq2vrvm2bpx3dzlrff2aggj7wihq66hfsbyd.onion:4006/list
+If your info is on the list, check if the WOWX transaction is pending in the multisig wallet
+> https://gnosis-safe.io/app/avax:0x28A32244A2075d204C625FB825Ead7BcB4EfDd90/transactions/queue
+If your WOWX transaction is not pending yet, wait a day or two for it the be added. This process is done manually and we would have to wait for someone in the multisig group to queue up the transaction. Once the transaction is queued, the required signature threshold must be met before the transaction becomes executable. This could take some time since members of the multisig group are volunteers and busy people. Let the transaction marinate a bit, it will eventually be sent out.
